@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loan Calculator — Monthly Payment, Interest &amp; Amortisation Online Free</title>
+    <meta
+      name="description"
+      content="Free online loan calculator to estimate monthly, biweekly, or weekly payments, total interest, payoff date, extra payment savings, and full amortisation schedules with CSV export."
+    />
+    <meta
+      name="keywords"
+      content="loan calculator, monthly payment calculator, amortisation schedule, interest calculator, extra payment calculator, mortgage calculator, car loan calculator, personal loan calculator"
+    />
+    <link rel="canonical" href="https://loan-calculator-online-free.vercel.app/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://loan-calculator-online-free.vercel.app/" />
+    <meta property="og:site_name" content="Loan Calculator" />
+    <meta property="og:title" content="Loan Calculator — Monthly Payment, Interest &amp; Amortisation Online Free" />
+    <meta
+      property="og:description"
+      content="Calculate monthly, biweekly, or weekly loan payments, total interest, extra payment savings, and downloadable amortisation schedules in your browser."
+    />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Loan Calculator — Monthly Payment, Interest &amp; Amortisation Online Free" />
+    <meta
+      name="twitter:description"
+      content="Estimate loan payments, compare up to 3 scenarios, explore balance charts, and export full amortisation schedules free online."
+    />
+    <meta name="theme-color" content="#047857" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('lc_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Loan Calculator — Monthly Payment, Interest & Amortisation Online Free",
+        "url": "https://loan-calculator-online-free.vercel.app/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "All",
+        "browserRequirements": "Requires JavaScript",
+        "description": "Free client-side loan calculator for monthly, biweekly, and weekly payments, interest totals, extra payment savings, scenario comparison, and downloadable amortisation schedules.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "featureList": [
+          "Monthly, biweekly, and weekly payment calculation",
+          "Extra monthly and one-off payment savings analysis",
+          "Interactive principal vs interest and balance-over-time charts",
+          "Full amortisation schedule with yearly grouping and CSV export",
+          "Side-by-side comparison of up to 3 loan scenarios",
+          "Shareable URL query parameters and printable summaries"
+        ]
+      }
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How is a monthly loan payment calculated?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Fixed-rate loans use the standard amortisation formula: P = L × [r(1 + r)^n] / [(1 + r)^n − 1], where L is the loan principal, r is the periodic interest rate (annual rate divided by payments per year), and n is the total number of payments. When the interest rate is 0%, the payment is simply L divided by n."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do extra payments reduce total loan interest?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Every extra dollar paid goes directly toward your remaining principal balance rather than interest. Because next period's interest is calculated on the lower balance, extra payments trigger compounding interest savings and shorten your payoff timeline."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between monthly, biweekly, and weekly payments?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly schedules make 12 payments per year, biweekly schedules make 26 payments per year, and weekly schedules make 52 payments per year. More frequent payments lower the balance slightly sooner each month, trimming total interest slightly over the life of the loan."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does this loan calculator store or send my financial data?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Every calculation runs completely inside your web browser with no backend server, no API key, and no account required. Your numbers are only saved locally if you choose to save scenarios or preferences, or encoded in the URL if you create a shareable link."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why might my lender's payment differ slightly from this calculator?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Lenders may use daily simple interest accrual based on actual calendar days, round each periodic payment differently, include origination or monthly servicing fees, or add escrow items such as property taxes and homeowners insurance on mortgages."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the difference between interest rate and APR?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The interest rate is the yearly cost of borrowing the principal alone. The Annual Percentage Rate (APR) includes both the interest rate and most mandatory lender fees (such as origination fees or discount points), giving a more complete picture when comparing offers."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased selection:bg-emerald-200 selection:text-emerald-950 dark:selection:bg-emerald-800 dark:selection:text-emerald-50">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
